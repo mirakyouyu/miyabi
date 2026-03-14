@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>2026年 新春特別鑑定 ── あなたの金運の流れを読み解く</title>
+<title>2026年3月 金運鑑定 ── 金運巫女みやび</title>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Noto+Serif+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -647,13 +647,61 @@ body {
 
 /* ─── Responsive ─── */
 @media (max-width: 600px) {
+  /* Hero */
+  .hero-inner { padding: 1.5rem 1.2rem; }
+  .hero-badge { font-size: 0.72rem; letter-spacing: 0.2em; padding: 0.4em 1.2em; }
+  .hero h1 { font-size: clamp(1.6rem, 7vw, 2.4rem); }
+  .hero h1 .accent { font-size: 0.55em; letter-spacing: 0.05em; }
+  .hero-sub { font-size: 0.88rem; line-height: 1.9; margin-top: 1.2rem; }
+
+  /* Sections */
+  .section { padding: 0 1.2rem 3.5rem; }
+  .section h2 { font-size: clamp(1.25rem, 5.5vw, 1.8rem); margin-bottom: 1.2rem; }
+  .section p { font-size: 0.9rem; }
+  .section-label { font-size: 0.65rem; }
+
+  /* Pain list */
+  .pain-list li { font-size: 0.88rem; padding: 0.8rem 0.8rem 0.8rem 2.2rem; }
+
+  /* Feature cards */
+  .feature-card { padding: 1.5rem; }
+  .feature-card h3 { font-size: 1.05rem; }
+  .feature-card p { font-size: 0.85rem; }
+
+  /* Testimonials */
+  .testimonial { padding: 1.5rem 1.2rem 1.5rem 1.8rem; }
+  .testimonial p { font-size: 0.88rem; }
+
+  /* Profile */
   .profile-card {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    padding: 1.5rem 1.2rem;
   }
-  .pricing-box { padding: 2rem 1.5rem; }
+
+  /* Pricing */
+  .pricing-section { padding: 3rem 1.2rem; }
+  .pricing-box { padding: 2rem 1.2rem; }
   .price-new { font-size: 2.4rem; }
+  .pricing-title { font-size: 1.2rem; }
+  .includes { padding: 1.2rem; }
+  .includes li { font-size: 0.85rem; }
+  .cta-button { font-size: 0.95rem; padding: 1rem 2rem; width: 100%; text-align: center; }
+  .urgency { margin: 1.5rem auto 0; padding: 1rem; }
+  .urgency p { font-size: 0.85rem; }
+
+  /* FAQ */
+  .faq-item summary { font-size: 0.9rem; }
+  .faq-item .faq-answer { font-size: 0.85rem; }
+
+  /* Footer */
+  .footer { padding: 3rem 1.2rem; }
+  .footer p { font-size: 1.1rem; }
+  .footer-note { font-size: 0.68rem; }
+
+  /* Divider */
+  .divider { padding: 2rem 1.2rem; }
 }
 
 /* ─── Scroll Animations ─── */
@@ -674,15 +722,13 @@ body {
 <!-- ════════ HERO ════════ -->
 <section class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">2026年 新春特別鑑定</div>
+    <div class="hero-badge">2026年3月 金運特別鑑定</div>
     <h1>
       <span class="accent">── 頑張っても、なぜかお金が入ってこない。それは、あなたのせいではありません ──</span>
-      あなたの「お金のブロック」と<br>本当の使命を、読み解く
+      あなたの「お金のブロック」と本当の使命を、読み解く
     </h1>
     <p class="hero-sub">
-      FX・副業・転職──何をやっても上手くいかないのには、理由があります。<br>
-      生年月日と姓名に刻まれた「命式」から、今世あなたがお金と豊かさを受け取るための<br>
-      本当の道筋を、みやびがお伝えします。
+      FX・副業・転職──何をやっても上手くいかないのには、理由があります。生年月日と姓名に刻まれた「命式」から、今世あなたがお金と豊かさを受け取るための本当の道筋を、金運巫女みやびがお伝えします。
     </p>
   </div>
   <div class="scroll-hint">
@@ -697,7 +743,7 @@ body {
   <!-- Pain Section -->
   <div class="section reveal">
     <span class="section-label">あなたにも、こんな悩みはありませんか？</span>
-    <h2>何をやっても上手くいかない。<br>その<span class="em">本当の理由</span>、知っていますか？</h2>
+    <h2>何をやっても上手くいかない。その<span class="em">本当の理由</span>、知っていますか？</h2>
     <ul class="pain-list">
       <li>FX・ネットワークビジネス・副業……挑戦するたびに失敗して、罪悪感だけが残る</li>
       <li>「お金は怖いもの」「稼ぐのは悪いこと」という感覚が、心の奥底にある</li>
@@ -707,9 +753,7 @@ body {
       <li>将来への不安（老後、借金、孤独）が頭から離れない</li>
     </ul>
     <p>
-      一つでも当てはまるなら、聞いてください。<br>
-      それは<strong>あなたの意志が弱いのでも、運が悪いのでもありません。</strong><br>
-      あなたの「命式」に合わないやり方で、命式に合わないタイミングに動いてきた──ただ、それだけのことなのです。
+      一つでも当てはまるなら、聞いてください。それは<strong>あなたの意志が弱いのでも、運が悪いのでもありません。</strong>あなたの「命式」に合わないやり方で、命式に合わないタイミングに動いてきた──ただ、それだけのことなのです。
     </p>
   </div>
 
@@ -718,7 +762,7 @@ body {
   <!-- Solution Section -->
   <div class="section reveal">
     <span class="section-label">その答えは、生まれた瞬間に刻まれています</span>
-    <h2>お金のブロックも、使命も、<br>すべて<span class="em">「命式」</span>に刻まれている</h2>
+    <h2>お金のブロックも、使命も、すべて<span class="em">「命式」</span>に刻まれている</h2>
     <p>
       「お金は怖い」「どうせ私には無理」──そう感じるのは、意志の問題ではありません。幼少期の体験や過去の失敗が潜在意識に刻まれ、あなたの行動を無意識に縛っています。そして実は、<strong>そのブロックのパターンすら、命式に現れています。</strong>
     </p>
@@ -726,7 +770,7 @@ body {
       東洋占術では、生まれた瞬間の天体の配置とお名前の数理が、その人の「財の器」と「今世の使命」を形づくると考えます。何をやっても上手くいかない方の多くは、器が小さいのではなく、<strong>自分の器の形を知らないまま、合わないことをし続けているだけ</strong>なのです。
     </p>
     <p>
-      みやびの鑑定では、四柱推命・数秘術・姓名判断を掛け合わせた独自メソッドで、あなたの金運ブロックの根本原因・本当の天職・2026年に動くべきタイミングを、具体的なメッセージでお伝えします。
+      金運巫女みやびの鑑定では、代々受け継いだ巫女の霊感と、四柱推命・数秘術・姓名判断を掛け合わせた独自メソッドで、あなたの金運ブロックの根本原因・本当の天職・2026年3月から動くべきタイミングを、具体的なメッセージでお伝えします。
     </p>
   </div>
 
@@ -759,7 +803,7 @@ body {
       </div>
       <div class="feature-card">
         <div class="num">05</div>
-        <h3>みやびからの個別メッセージ</h3>
+        <h3>金運巫女みやびからの個別メッセージ</h3>
         <p>あなたの悩みと命式を照らし合わせ、今のあなたに必要な言葉を、みやびが直接お伝えします。データではなく、あなたの人生に寄り添ったメッセージです。</p>
       </div>
     </div>
@@ -794,9 +838,9 @@ body {
     <div class="profile-card">
       <div class="profile-avatar">✦</div>
       <div class="profile-info">
-        <h3>みやび</h3>
-        <div class="title">東洋占術研究家 ／ 金運専門鑑定師</div>
-        <p>鑑定歴7年、累計3,000名以上を鑑定。四柱推命・数秘術・姓名判断を融合した独自の「金運マッピングメソッド」を確立。「占いは当てるものではなく、使うもの」をモットーに、実践的なアドバイスに定評がある。</p>
+        <h3>金運巫女みやび</h3>
+        <div class="title">代々巫女の家系 ／ 金運専門鑑定師</div>
+        <p>代々続く巫女の家系に生まれ、幼少より霊的感性を磨いてきた。鑑定歴7年、累計3,000名以上を鑑定。四柱推命・数秘術・姓名判断と、巫女として受け継いだ霊感を融合した独自メソッドで、お金のブロック解除から天職の発見まで、魂に響くメッセージを届けている。</p>
       </div>
     </div>
   </div>
@@ -806,13 +850,13 @@ body {
 <!-- ════════ PRICING ════════ -->
 <section class="pricing-section">
   <div class="reveal">
-    <span class="section-label">新春限定価格</span>
+    <span class="section-label">3月限定価格</span>
     <h2 style="font-family:'Shippori Mincho',serif; font-size:clamp(1.4rem,4vw,2rem); color:var(--ink); margin-bottom:2rem;">
-      2026年の金運を<span style="color:var(--crimson);">味方につける</span>
+      2026年3月、あなたの金運を<span style="color:var(--crimson);">動かす</span>
     </h2>
 
     <div class="pricing-box">
-      <div class="pricing-label">新春特別鑑定 ── 金運フルリーディング</div>
+      <div class="pricing-label">3月金運鑑定 ── 金運フルリーディング</div>
       <div class="pricing-title">あなただけの金運設計書</div>
 
       <div class="price-row">
@@ -820,7 +864,7 @@ body {
         <span class="price-arrow">→</span>
         <span class="price-new">¥4,980<small>（税込）</small></span>
       </div>
-      <div class="price-note">※ 新春特別割引：50%OFF以上</div>
+      <div class="price-note">※ 3月限定割引：50%OFF以上</div>
 
       <div class="includes">
         <h4>鑑定内容に含まれるもの</h4>
@@ -838,7 +882,7 @@ body {
     </div>
 
     <div class="urgency">
-      <p>⚠ 先着50名様限定の新春価格です</p>
+      <p>⚠ 先着50名様限定の3月限定価格です</p>
       <small>定員に達し次第、通常価格に戻ります</small>
     </div>
 
@@ -878,10 +922,10 @@ body {
   <p>
     頑張ってきたあなたへ。<br>
     もう、自分を責めなくていい。<br>
-    2026年、あなた本来の流れを<br>取り戻してください。
+    2026年3月、あなた本来の流れを<br>取り戻してください。
   </p>
-  <a href="https://miyabi01.com/items/69b4e0912cd2e1199c138e5b" class="cta-button">新春鑑定に申し込む</a>
-  <div class="cta-sub" style="color:rgba(245,230,184,0.4);">先着50名様限定 ／ 特別価格</div>
+  <a href="https://miyabi01.com/items/69b4e0912cd2e1199c138e5b" class="cta-button">3月金運鑑定に申し込む</a>
+  <div class="cta-sub" style="color:rgba(245,230,184,0.4);">先着50名様限定 ／ 3月限定価格</div>
 
   <div class="footer-note">
     ※ 本鑑定は占いを基にしたアドバイスであり、投資・金融商品の勧誘ではありません。<br>
