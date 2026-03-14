@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年 新春特別鑑定 ── あなたの金運の流れを読み解く</title>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Noto+Serif+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold-100: #FFF8E7;
+  --gold-200: #F5E6B8;
+  --gold-300: #E8C861;
+  --gold-400: #D4A520;
+  --gold-500: #B8860B;
+  --gold-600: #8B6914;
+  --crimson: #8B0000;
+  --crimson-light: #A52A2A;
+  --ink: #1A0A00;
+  --ink-soft: #3D2B1F;
+  --cream: #FDF8F0;
+  --cream-dark: #F5EDE0;
+  --white: #FFFDF7;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  background: var(--ink);
+  color: var(--ink-soft);
+  line-height: 1.9;
+  overflow-x: hidden;
+}
+
+/* ─── Hero ─── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(212,165,32,0.15) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 50% at 30% 70%, rgba(139,0,0,0.08) 0%, transparent 60%),
+    linear-gradient(175deg, #0D0600 0%, #1A0A00 30%, #1F0E02 60%, #0D0600 100%);
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23D4A520' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.5;
+}
+
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  padding: 2rem;
+  max-width: 800px;
+  animation: fadeUp 1.2s ease-out;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  0%, 100% { background-position: -200% center; }
+  50% { background-position: 200% center; }
+}
+
+@keyframes gentlePulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.hero-badge {
+  display: inline-block;
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.35em;
+  color: var(--gold-300);
+  border: 1px solid var(--gold-500);
+  padding: 0.5em 2em;
+  margin-bottom: 2.5rem;
+  animation: gentlePulse 3s ease-in-out infinite;
+}
+
+.hero h1 {
+  font-family: 'Shippori Mincho', serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 6vw, 3.8rem);
+  line-height: 1.3;
+  color: var(--gold-200);
+  margin-bottom: 1rem;
+  background: linear-gradient(90deg, var(--gold-200), var(--gold-400), var(--gold-200), var(--gold-300));
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 6s ease-in-out infinite;
+}
+
+.hero h1 .accent {
+  display: block;
+  font-size: 0.45em;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  -webkit-text-fill-color: var(--gold-300);
+  opacity: 0.8;
+  margin-bottom: 0.5em;
+}
+
+.hero-sub {
+  font-family: 'Noto Serif JP', serif;
+  font-weight: 300;
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: rgba(245,230,184,0.7);
+  max-width: 540px;
+  margin: 1.5rem auto 0;
+  line-height: 2;
+}
+
+.scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--gold-500);
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  animation: float 2.5s ease-in-out infinite;
+  opacity: 0.5;
+}
+
+.scroll-hint span {
+  display: block;
+  width: 1px;
+  height: 40px;
+  background: linear-gradient(to bottom, var(--gold-500), transparent);
+  margin: 0.8rem auto 0;
+}
+
+/* ─── Main Content ─── */
+.content {
+  background: var(--cream);
+  position: relative;
+}
+
+.content::before {
+  content: '';
+  display: block;
+  height: 120px;
+  background: linear-gradient(to bottom, var(--ink), var(--cream));
+}
+
+/* ─── Sections ─── */
+.section {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 2rem 5rem;
+}
+
+.section-label {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.4em;
+  color: var(--gold-500);
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.section h2 {
+  font-family: 'Shippori Mincho', serif;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  color: var(--ink);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.section h2 .em {
+  color: var(--crimson);
+}
+
+.section p {
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+}
+
+.section p strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* ─── Pain Points ─── */
+.pain-list {
+  list-style: none;
+  margin: 2rem 0;
+  padding: 0;
+}
+
+.pain-list li {
+  position: relative;
+  padding: 1rem 1rem 1rem 2.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  background: rgba(139,0,0,0.03);
+  border-left: 3px solid var(--crimson);
+  border-radius: 0 8px 8px 0;
+}
+
+.pain-list li::before {
+  content: '✦';
+  position: absolute;
+  left: 0.8rem;
+  color: var(--crimson);
+  font-size: 0.8rem;
+}
+
+/* ─── Divider ─── */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 3rem 2rem;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.divider::before, .divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, var(--gold-300), transparent);
+}
+
+.divider span {
+  font-family: 'Shippori Mincho', serif;
+  color: var(--gold-500);
+  font-size: 1.2rem;
+}
+
+/* ─── Feature Cards ─── */
+.features {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.feature-card {
+  background: var(--white);
+  border: 1px solid var(--gold-200);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(180,130,20,0.1);
+}
+
+.feature-card .num {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--gold-300);
+  opacity: 0.5;
+  margin-bottom: 0.5rem;
+}
+
+.feature-card h3 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.8rem;
+}
+
+.feature-card p {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* ─── Testimonials ─── */
+.testimonial {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 2rem 2rem 2rem 2.5rem;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--gold-400);
+  position: relative;
+}
+
+.testimonial::before {
+  content: '❝';
+  position: absolute;
+  top: 0.5rem;
+  left: 0.6rem;
+  font-size: 1.5rem;
+  color: var(--gold-300);
+  opacity: 0.4;
+}
+
+.testimonial p {
+  font-family: 'Noto Serif JP', serif;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  font-style: italic;
+  margin-bottom: 0.8rem;
+}
+
+.testimonial cite {
+  font-style: normal;
+  font-size: 0.8rem;
+  color: var(--gold-600);
+  font-weight: 500;
+}
+
+/* ─── Pricing ─── */
+.pricing-section {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 30%, rgba(212,165,32,0.06) 0%, transparent 70%),
+    var(--cream-dark);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.pricing-box {
+  max-width: 560px;
+  margin: 0 auto;
+  background: var(--white);
+  border: 2px solid var(--gold-300);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.pricing-box::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--gold-400), var(--gold-300), var(--gold-400));
+}
+
+.pricing-label {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.3em;
+  color: var(--gold-500);
+  margin-bottom: 0.5rem;
+}
+
+.pricing-title {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 2rem;
+}
+
+.price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.price-old {
+  font-size: 1.1rem;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.price-arrow {
+  font-size: 1.2rem;
+  color: var(--crimson);
+}
+
+.price-new {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--crimson);
+  line-height: 1;
+}
+
+.price-new small {
+  font-size: 0.4em;
+  font-weight: 500;
+  vertical-align: baseline;
+}
+
+.price-note {
+  font-size: 0.78rem;
+  color: #999;
+  margin-top: 0.3rem;
+  margin-bottom: 2rem;
+}
+
+.includes {
+  text-align: left;
+  margin: 2rem 0;
+  padding: 1.5rem;
+  background: rgba(212,165,32,0.05);
+  border-radius: 10px;
+}
+
+.includes h4 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.85rem;
+  color: var(--gold-600);
+  letter-spacing: 0.15em;
+  margin-bottom: 1rem;
+}
+
+.includes ul {
+  list-style: none;
+  padding: 0;
+}
+
+.includes li {
+  font-size: 0.88rem;
+  padding: 0.4rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+  color: var(--ink-soft);
+}
+
+.includes li::before {
+  content: '◈';
+  position: absolute;
+  left: 0;
+  color: var(--gold-400);
+  font-size: 0.75rem;
+}
+
+/* ─── CTA ─── */
+.cta-button {
+  display: inline-block;
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--white);
+  background: linear-gradient(135deg, var(--crimson) 0%, #A52A2A 50%, var(--crimson) 100%);
+  background-size: 200% 200%;
+  border: none;
+  border-radius: 60px;
+  padding: 1.1rem 3.5rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.4s;
+  box-shadow: 0 4px 20px rgba(139,0,0,0.25);
+}
+
+.cta-button:hover {
+  background-position: 100% 100%;
+  box-shadow: 0 8px 32px rgba(139,0,0,0.35);
+  transform: translateY(-2px);
+}
+
+.cta-sub {
+  font-size: 0.75rem;
+  color: #999;
+  margin-top: 1rem;
+}
+
+/* ─── Guarantee ─── */
+.guarantee {
+  max-width: 560px;
+  margin: 3rem auto 0;
+  padding: 1.5rem;
+  border: 1px dashed var(--gold-300);
+  border-radius: 12px;
+  text-align: center;
+}
+
+.guarantee h4 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.95rem;
+  color: var(--gold-600);
+  margin-bottom: 0.5rem;
+}
+
+.guarantee p {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  line-height: 1.8;
+}
+
+/* ─── Urgency Bar ─── */
+.urgency {
+  max-width: 560px;
+  margin: 2rem auto 0;
+  background: rgba(139,0,0,0.06);
+  border: 1px solid rgba(139,0,0,0.15);
+  border-radius: 10px;
+  padding: 1.2rem 1.5rem;
+  text-align: center;
+}
+
+.urgency p {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 0.9rem;
+  color: var(--crimson);
+  font-weight: 600;
+  margin: 0;
+}
+
+.urgency small {
+  font-family: 'Zen Kaku Gothic New', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+  display: block;
+  margin-top: 0.3rem;
+}
+
+/* ─── Profile ─── */
+.profile-card {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  background: var(--white);
+  border-radius: 12px;
+  padding: 2rem;
+  border: 1px solid var(--gold-200);
+  margin: 2rem 0;
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--gold-300), var(--gold-500));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.profile-info h3 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 0.3rem;
+}
+
+.profile-info .title {
+  font-size: 0.78rem;
+  color: var(--gold-600);
+  letter-spacing: 0.1em;
+  margin-bottom: 0.8rem;
+}
+
+.profile-info p {
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* ─── FAQ ─── */
+.faq-item {
+  border-bottom: 1px solid var(--gold-200);
+  padding: 1.5rem 0;
+}
+
+.faq-item summary {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.3rem;
+  color: var(--gold-400);
+  transition: transform 0.3s;
+}
+
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.faq-item .faq-answer {
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+  margin-top: 1rem;
+  padding-left: 0;
+  line-height: 1.9;
+}
+
+/* ─── Footer ─── */
+.footer {
+  background: var(--ink);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.footer p {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 1.3rem;
+  color: var(--gold-200);
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+.footer .cta-button {
+  margin-bottom: 1.5rem;
+}
+
+.footer-note {
+  font-size: 0.72rem;
+  color: rgba(245,230,184,0.3);
+  margin-top: 3rem;
+  line-height: 1.8;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 600px) {
+  .profile-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .pricing-box { padding: 2rem 1.5rem; }
+  .price-new { font-size: 2.4rem; }
+}
+
+/* ─── Scroll Animations ─── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- ════════ HERO ════════ -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">2026年 新春特別鑑定</div>
+    <h1>
+      <span class="accent">── なぜ、あの人だけがお金に愛されるのか ──</span>
+      あなたの金運の<br>「流れ」を読み解く
+    </h1>
+    <p class="hero-sub">
+      生年月日と姓名から導き出す、あなただけの金運マップ。<br>
+      2026年、お金に好かれる人生の設計図を手に入れてください。
+    </p>
+  </div>
+  <div class="scroll-hint">
+    SCROLL
+    <span></span>
+  </div>
+</section>
+
+<!-- ════════ CONTENT ════════ -->
+<div class="content">
+
+  <!-- Pain Section -->
+  <div class="section reveal">
+    <span class="section-label">あなたにも、こんな悩みはありませんか？</span>
+    <h2>お金の不安から、<br>いつまでも<span class="em">抜け出せない理由</span></h2>
+    <ul class="pain-list">
+      <li>収入は悪くないはずなのに、なぜかお金が貯まらない</li>
+      <li>副業や投資を始めたいけれど、何から手をつければいいか分からない</li>
+      <li>同じ環境にいる同僚だけが、なぜか昇進・昇給していく</li>
+      <li>「今年こそ」と思いながら、毎年同じ場所にいる自分に気づく</li>
+      <li>お金のことを考えると、漠然とした不安で胸がざわつく</li>
+    </ul>
+    <p>
+      もし、一つでも当てはまるなら──<br>
+      それは<strong>あなたの努力が足りないのではありません。</strong><br>
+      お金の「流れ」と、あなたの行動のタイミングが、ほんの少しだけズレているだけなのです。
+    </p>
+  </div>
+
+  <div class="divider"><span>◆</span></div>
+
+  <!-- Solution Section -->
+  <div class="section reveal">
+    <span class="section-label">その答えは、生まれた瞬間に刻まれています</span>
+    <h2>金運には<span class="em">「設計図」</span>がある</h2>
+    <p>
+      東洋占術では、人が生まれた瞬間の天体の配置と、名前に宿る数理の力が、その人の「財の器」を形づくると考えます。
+    </p>
+    <p>
+      <strong>財の器とは、あなたがお金を受け取れる容量のこと。</strong><br>
+      器が小さいわけではありません。多くの方は、その器の「使い方」を知らないだけです。
+    </p>
+    <p>
+      この鑑定では、四柱推命・数秘術・姓名判断を掛け合わせた独自メソッドで、あなたの金運の全体像を立体的に読み解きます。「いつ」「どんな行動を取れば」お金の流れがあなたに向くのか──その具体的な道筋を、2026年の運勢と共にお伝えします。
+    </p>
+  </div>
+
+  <div class="divider"><span>◆</span></div>
+
+  <!-- Features Section -->
+  <div class="section reveal">
+    <span class="section-label">鑑定でお届けする内容</span>
+    <h2>あなた専用の<span class="em">金運レポート</span></h2>
+    <div class="features">
+      <div class="feature-card">
+        <div class="num">01</div>
+        <h3>あなたの「財の器」タイプ診断</h3>
+        <p>生年月日から、あなたが持って生まれた金運の性質を5つのタイプに分類。コツコツ蓄財型か、一攫千金型か、人脈経由型か──自分の強みを知ることで、無駄な努力を手放せます。</p>
+      </div>
+      <div class="feature-card">
+        <div class="num">02</div>
+        <h3>2026年 月別・金運カレンダー</h3>
+        <p>12ヶ月分の金運バイオリズムを図解。「攻めの月」「守りの月」「種まきの月」を明確にし、大きな出費や投資の最適タイミングをアドバイスします。</p>
+      </div>
+      <div class="feature-card">
+        <div class="num">03</div>
+        <h3>姓名に宿る「金運数」の解読</h3>
+        <p>お名前の画数から導き出される財運の数理を鑑定。改名の必要はありません。名前の力を活かす署名法・通称の使い方までお伝えします。</p>
+      </div>
+      <div class="feature-card">
+        <div class="num">04</div>
+        <h3>開運アクション＆金運を呼ぶ習慣</h3>
+        <p>あなたの命式に合った、具体的な開運行動リスト。ラッキーカラー・方位・数字はもちろん、お財布の買い替え時期や口座の整理法まで、実践的にご提案します。</p>
+      </div>
+      <div class="feature-card">
+        <div class="num">05</div>
+        <h3>鑑定後30日間のフォローアップ</h3>
+        <p>鑑定書の内容について、分からないことがあれば30日間メールでご質問いただけます。「自分の場合はどうすれば？」という個別の疑問にもお答えします。</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="divider"><span>◆</span></div>
+
+  <!-- Testimonials -->
+  <div class="section reveal">
+    <span class="section-label">お客様の声</span>
+    <h2>鑑定を受けた方々の<span class="em">変化</span></h2>
+    <div class="testimonial">
+      <p>「攻めの月」に思い切って副業を始めたら、3ヶ月で本業の月収を超えました。タイミングの力ってこういうことなんですね。</p>
+      <cite>── T.K 様（30代・会社員）</cite>
+    </div>
+    <div class="testimonial">
+      <p>自分が「人脈経由型」だと知ってから、交際費をケチるのをやめました。不思議なことに、その後から仕事の紹介が増え、年収が1.5倍に。</p>
+      <cite>── M.S 様（40代・フリーランス）</cite>
+    </div>
+    <div class="testimonial">
+      <p>漠然とした不安が消えたのが一番大きいです。「ここは守りの時期」と分かるだけで、焦らなくなりました。</p>
+      <cite>── A.Y 様（50代・経営者）</cite>
+    </div>
+  </div>
+
+  <div class="divider"><span>◆</span></div>
+
+  <!-- Profile -->
+  <div class="section reveal">
+    <span class="section-label">鑑定師プロフィール</span>
+    <h2>鑑定する人</h2>
+    <div class="profile-card">
+      <div class="profile-avatar">✦</div>
+      <div class="profile-info">
+        <h3>みやび</h3>
+        <div class="title">東洋占術研究家 ／ 金運専門鑑定師</div>
+        <p>鑑定歴7年、累計3,000名以上を鑑定。四柱推命・数秘術・姓名判断を融合した独自の「金運マッピングメソッド」を確立。「占いは当てるものではなく、使うもの」をモットーに、実践的なアドバイスに定評がある。</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<!-- ════════ PRICING ════════ -->
+<section class="pricing-section">
+  <div class="reveal">
+    <span class="section-label">新春限定価格</span>
+    <h2 style="font-family:'Shippori Mincho',serif; font-size:clamp(1.4rem,4vw,2rem); color:var(--ink); margin-bottom:2rem;">
+      2026年の金運を<span style="color:var(--crimson);">味方につける</span>
+    </h2>
+
+    <div class="pricing-box">
+      <div class="pricing-label">新春特別鑑定 ── 金運フルリーディング</div>
+      <div class="pricing-title">あなただけの金運設計書</div>
+
+      <div class="price-row">
+        <span class="price-old">¥29,800</span>
+        <span class="price-arrow">→</span>
+        <span class="price-new">¥14,800<small>（税込）</small></span>
+      </div>
+      <div class="price-note">※ 新春特別割引：50%OFF</div>
+
+      <div class="includes">
+        <h4>鑑定内容に含まれるもの</h4>
+        <ul>
+          <li>金運フルリーディング鑑定書（PDF 約20〜30ページ）</li>
+          <li>2026年 月別金運カレンダー</li>
+          <li>財の器タイプ診断シート</li>
+          <li>開運アクションリスト</li>
+          <li>30日間メールフォローアップ</li>
+        </ul>
+      </div>
+
+      <a href="#" class="cta-button">今すぐ鑑定を申し込む</a>
+      <div class="cta-sub">お申し込み後、3営業日以内に鑑定書をお届けします</div>
+    </div>
+
+    <div class="urgency">
+      <p>⚠ 先着50名様限定の新春価格です</p>
+      <small>定員に達し次第、通常価格に戻ります</small>
+    </div>
+
+    <div class="guarantee">
+      <h4>🛡 安心の返金保証</h4>
+      <p>鑑定内容にご満足いただけなかった場合は、お届けから7日以内にご連絡ください。理由を問わず、全額返金いたします。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ════════ FAQ ════════ -->
+<div class="content" style="padding-top: 0;">
+  <div class="section reveal" style="padding-top: 4rem;">
+    <span class="section-label">よくあるご質問</span>
+    <h2>FAQ</h2>
+
+    <details class="faq-item">
+      <summary>鑑定に必要な情報は何ですか？</summary>
+      <div class="faq-answer">生年月日（西暦）、出生時刻（分かる範囲で）、お名前（漢字・ふりがな）の3点です。出生時刻が不明な場合でも鑑定は可能ですが、精度がやや変わります。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>占いを信じていなくても効果はありますか？</summary>
+      <div class="faq-answer">はい。この鑑定は「信じる・信じない」ではなく、行動のタイミングを最適化するための実践的なガイドです。「やるべきことは分かっているけど、いつやるか迷う」方にこそ効果的です。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>鑑定結果はいつ届きますか？</summary>
+      <div class="faq-answer">お申し込みから3営業日以内にPDFでお届けします。混雑時は最大5営業日いただくことがありますが、その場合は事前にご連絡します。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>対面やZoomでの鑑定はありますか？</summary>
+      <div class="faq-answer">本プランはPDF鑑定書＋メールフォローのサービスです。対面・Zoom鑑定をご希望の方は、別途ご相談ください。</div>
+    </details>
+
+    <details class="faq-item">
+      <summary>家族や友人の分も申し込めますか？</summary>
+      <div class="faq-answer">はい、ご本人の許可があれば代理でのお申し込みも可能です。贈り物としてもご好評いただいています。</div>
+    </details>
+  </div>
+</div>
+
+<!-- ════════ FOOTER CTA ════════ -->
+<footer class="footer">
+  <p>
+    2026年──<br>
+    お金に「選ばれる」一年に<br>しませんか。
+  </p>
+  <a href="#" class="cta-button">新春鑑定に申し込む</a>
+  <div class="cta-sub" style="color:rgba(245,230,184,0.4);">先着50名様限定 ／ 50%OFF ／ 返金保証あり</div>
+
+  <div class="footer-note">
+    ※ 本鑑定は占いを基にしたアドバイスであり、投資・金融商品の勧誘ではありません。<br>
+    ※ 効果には個人差があります。<br>
+    © 2026 All Rights Reserved.
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
